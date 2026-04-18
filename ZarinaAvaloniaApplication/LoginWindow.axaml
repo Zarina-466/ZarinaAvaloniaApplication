@@ -1,0 +1,94 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ZarinaAvaloniaApplication.LoginWindow"
+        Width="460"
+        Height="640"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen"
+        Title="Авторизация"
+        Background="#F4EFE8">
+    <Border Margin="18"
+            CornerRadius="10"
+            Background="White"
+            Padding="16">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,*"
+                  RowSpacing="8">
+                <TextBlock Grid.Row="0"
+                           Text="Вход в систему"
+                           FontSize="24"
+                           FontWeight="Bold"
+                           Foreground="#2D2624" />
+
+                <TextBlock Grid.Row="1"
+                           Text="Логин"
+                           Foreground="#6A5C52" />
+                <TextBox Grid.Row="2"
+                         x:Name="LoginTextBox"
+                         Watermark="Введите логин"
+                         KeyUp="Input_OnKeyUp" />
+
+                <TextBlock Grid.Row="3"
+                           Text="Пароль"
+                           Foreground="#6A5C52" />
+                <TextBox Grid.Row="4"
+                         x:Name="PasswordTextBox"
+                         Watermark="Введите пароль"
+                         PasswordChar="*"
+                         KeyUp="Input_OnKeyUp" />
+
+                <StackPanel Grid.Row="5"
+                            Orientation="Horizontal"
+                            Spacing="8"
+                            HorizontalAlignment="Right">
+                    <Button x:Name="ExitButton"
+                            Content="Выход"
+                            Click="ExitButton_OnClick" />
+                    <Button x:Name="LoginButton"
+                            Content="Войти"
+                            Click="LoginButton_OnClick"
+                            Background="#6F4436"
+                            Foreground="White" />
+                </StackPanel>
+
+                <Separator Grid.Row="6" Margin="0,4,0,4" />
+
+                <TextBlock Grid.Row="7"
+                           Text="Регистрация"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Foreground="#2D2624" />
+
+                <TextBox Grid.Row="8"
+                         x:Name="RegisterFullNameTextBox"
+                         Watermark="ФИО" />
+                <TextBox Grid.Row="9"
+                         x:Name="RegisterPhoneTextBox"
+                         Watermark="Телефон" />
+                <TextBox Grid.Row="10"
+                         x:Name="RegisterEmailTextBox"
+                         Watermark="Email" />
+                <TextBox Grid.Row="11"
+                         x:Name="RegisterLoginTextBox"
+                         Watermark="Логин" />
+                <TextBox Grid.Row="12"
+                         x:Name="RegisterPasswordTextBox"
+                         Watermark="Пароль"
+                         PasswordChar="*" />
+
+                <Button Grid.Row="13"
+                        x:Name="RegisterButton"
+                        HorizontalAlignment="Right"
+                        Content="Зарегистрироваться"
+                        Click="RegisterButton_OnClick" />
+
+                <TextBlock Grid.Row="14"
+                           x:Name="StatusTextBlock"
+                           Text=""
+                           TextWrapping="Wrap"
+                           Foreground="#6A5C52"
+                           VerticalAlignment="Bottom" />
+            </Grid>
+        </ScrollViewer>
+    </Border>
+</Window>

@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1384 >>
+stream
+BT
+/F1 12 Tf
+50 800 Td
+(Diagram Class_user) Tj
+0 -20 Td
+(# Class_App) Tj
+0 -16 Td
+0 -16 Td
+(```mermaid) Tj
+0 -16 Td
+(classDiagram) Tj
+0 -16 Td
+(class MainWindow {) Tj
+0 -16 Td
+(  -AppDbContext _dbContext) Tj
+0 -16 Td
+(  -User _currentUser) Tj
+0 -16 Td
+(  +Login\\(\\)) Tj
+0 -16 Td
+(  +Register\\(\\)) Tj
+0 -16 Td
+(  +LoadServicesPage\\(\\)) Tj
+0 -16 Td
+(  +CreateAppointment\\(\\)) Tj
+0 -16 Td
+(  +CreateReview\\(\\)) Tj
+0 -16 Td
+(}) Tj
+0 -16 Td
+0 -16 Td
+(class AppDbContext) Tj
+0 -16 Td
+(class DatabaseInitializer {) Tj
+0 -16 Td
+(  +InitializeAsync\\(\\)) Tj
+0 -16 Td
+(}) Tj
+0 -16 Td
+(class LastModifiedService {) Tj
+0 -16 Td
+(  +ResolveNextTimestamp\\(\\)) Tj
+0 -16 Td
+(}) Tj
+0 -16 Td
+(class PasswordService {) Tj
+0 -16 Td
+(  +Hash\\(\\)) Tj
+0 -16 Td
+(  +Verify\\(\\)) Tj
+0 -16 Td
+(}) Tj
+0 -16 Td
+0 -16 Td
+(class User) Tj
+0 -16 Td
+(class Service) Tj
+0 -16 Td
+(class Appointment) Tj
+0 -16 Td
+(class Review) Tj
+0 -16 Td
+(class QualificationRequest) Tj
+0 -16 Td
+0 -16 Td
+(MainWindow --> AppDbContext) Tj
+0 -16 Td
+(MainWindow --> DatabaseInitializer) Tj
+0 -16 Td
+(MainWindow --> LastModifiedService) Tj
+0 -16 Td
+(MainWindow --> PasswordService) Tj
+0 -16 Td
+(AppDbContext --> User) Tj
+0 -16 Td
+(AppDbContext --> Service) Tj
+0 -16 Td
+(AppDbContext --> Appointment) Tj
+0 -16 Td
+(AppDbContext --> Review) Tj
+0 -16 Td
+(AppDbContext --> QualificationRequest) Tj
+0 -16 Td
+(```) Tj
+0 -16 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1746
+%%EOF

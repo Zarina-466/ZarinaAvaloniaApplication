@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1147 >>
+stream
+BT
+/F1 12 Tf
+50 800 Td
+(Diagram ER_user) Tj
+0 -20 Td
+(# ER_Database) Tj
+0 -16 Td
+0 -16 Td
+(```mermaid) Tj
+0 -16 Td
+(erDiagram) Tj
+0 -16 Td
+(roles ||--o{ users : has) Tj
+0 -16 Td
+(qualifications ||--o{ users : level) Tj
+0 -16 Td
+(service_types ||--o{ services : groups) Tj
+0 -16 Td
+(collections ||--o{ service_collections : part_of) Tj
+0 -16 Td
+(services ||--o{ service_collections : mapped) Tj
+0 -16 Td
+(users ||--o{ master_services : master) Tj
+0 -16 Td
+(services ||--o{ master_services : provides) Tj
+0 -16 Td
+(users ||--o{ appointments : client) Tj
+0 -16 Td
+(users ||--o{ appointments : master) Tj
+0 -16 Td
+(services ||--o{ appointments : booked) Tj
+0 -16 Td
+(users ||--o{ reviews : author) Tj
+0 -16 Td
+(appointments ||--o{ reviews : source) Tj
+0 -16 Td
+(services ||--o{ reviews : target_service) Tj
+0 -16 Td
+(users ||--o{ reviews : target_master) Tj
+0 -16 Td
+(users ||--o{ qualification_requests : sender) Tj
+0 -16 Td
+(qualifications ||--o{ qualification_requests : from_level) Tj
+0 -16 Td
+(qualifications ||--o{ qualification_requests : to_level) Tj
+0 -16 Td
+(users ||--o{ qualification_requests : moderator) Tj
+0 -16 Td
+(```) Tj
+0 -16 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1509
+%%EOF
